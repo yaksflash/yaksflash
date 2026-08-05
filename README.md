@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+## Изучаю новые языки:
+- ChatGPT
+- Claude
+- Gemini
+- DeepSeek
+и другие
 <!--
 **yaksflash/yaksflash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

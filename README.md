@@ -24,18 +24,6 @@
 
 ---
 
-### 🚀 Recent Projects
-
-<!-- REPOS:START -->
-- **[medApp](https://github.com/yaksflash/medApp)** `Kotlin` — Приложение для учёта и контроля лекарств
-- **[MAX_ReExtera](https://github.com/yaksflash/MAX_ReExtera)** — Exteragram Plugin
-- **[TGFreebiesBOT](https://github.com/yaksflash/TGFreebiesBOT)** `Python` — Бот с розыгрышами телеграм премиумов и звёзд
-- **[RealConsolePacMan](https://github.com/yaksflash/RealConsolePacMan)** `C#` — Console Game "Pac-Man"
-- **[Sudoku-Master](https://github.com/yaksflash/Sudoku-Master)** `Python` — Программа, которая решает головоломки Судоку
-<!-- REPOS:END -->
-
----
-
 ### 📊 Stats
 
 <div align="center">

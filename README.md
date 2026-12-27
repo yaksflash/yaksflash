@@ -46,13 +46,6 @@
 ### 📊 Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yaksflash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaksflash&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&hide=ShaderLab,HLSL" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/yaksflash/yaksflash/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" />
-  <img src="https://raw.githubusercontent.com/yaksflash/yaksflash/output/github-contribution-grid-snake.svg#gh-light-mode-only" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=yaksflash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yaksflash&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&hide=ShaderLab,HLSL" />
 </div>

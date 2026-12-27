@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=550&lines=Hey%2C+I'm+Max+(yaksflash)+%F0%9F%91%8B;Kotlin+%26+Android+Developer;Python+Bots+%26+C%23+Games;Building+cool+stuff+in+Moscow" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=900&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Max+(yaksflash)+%F0%9F%91%8B;Everything+Developer;Stack%3A+Gemini%2C+ChatGPT%2C+Claude;Writing+code;Writing+prompts" alt="Typing SVG" />
 
 <br/>
 

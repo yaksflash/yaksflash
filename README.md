@@ -28,19 +28,6 @@
   <img src="https://streak-stats.demolab.com?user=yaksflash&theme=radical&hide_border=true&locale=ru" alt="Серия коммитов" width="70%" />
 </p>
 
-<h3 align="left">🏆 Достижения:</h3>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=yaksflash&theme=radical&no-frame=true&row=1&column=6&margin-w=8" alt="Трофеи GitHub" />
-</p>
-
-<h3 align="left">💼 Проекты:</h3>
-
-<p align="center">
-  <a href="https://github.com/yaksflash/max-clicker">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yaksflash&repo=max-clicker&theme=radical&hide_border=true&locale=ru" alt="max-clicker" />
-  </a>
-</p>
 
 <h3 align="left">📫 Связь со мной:</h3>
 

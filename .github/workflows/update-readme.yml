@@ -1,0 +1,85 @@
+name: Update README & Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # каждый день в 00:00 UTC
+  workflow_dispatch:    # можно запускать вручную
+
+permissions:
+  contents: write
+
+jobs:
+  update-repos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update recent repos in README.md
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, re, urllib.request
+
+          user = os.environ["GITHUB_REPOSITORY_OWNER"]
+          url = f"https://api.github.com/users/{user}/repos?sort=pushed&per_page=20"
+          req = urllib.request.Request(url, headers={
+              "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+              "Accept": "application/vnd.github+json",
+          })
+          with urllib.request.urlopen(req) as resp:
+              repos = json.loads(resp.read().decode())
+
+          lines = []
+          for r in repos:
+              if r.get("fork") or r["name"] == user:
+                  continue
+              lang = f" `{r['language']}`" if r.get("language") else ""
+              desc = f" — {r['description']}" if r.get("description") else ""
+              lines.append(f"- **[{r['name']}]({r['html_url']})**{lang}{desc}")
+              if len(lines) == 5:
+                  break
+
+          block = "<!-- REPOS:START -->\n" + "\n".join(lines) + "\n<!-- REPOS:END -->"
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          updated = re.sub(
+              r"<!-- REPOS:START -->.*?<!-- REPOS:END -->",
+              block,
+              content,
+              flags=re.DOTALL,
+          )
+
+          if updated != content:
+              with open("README.md", "w", encoding="utf-8") as f:
+                  f.write(updated)
+          EOF
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet && exit 0
+          git add README.md
+          git commit -m "chore: update recent repos"
+          git push
+
+  generate-snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Push snake to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

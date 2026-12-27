@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 55" width="650" height="55">
+  <style>
+    .text {
+      font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+      font-size: 24px;
+      font-weight: 700;
+      fill: #7AA2F7;
+    }
+    .cursor {
+      fill: #7AA2F7;
+      animation: blink 0.8s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Line 1: Hey, I'm Max (yaksflash) 👋 (0% - 22%) */
+    .l1 {
+      animation: l1 16s linear infinite;
+    }
+    @keyframes l1 {
+      0%, 21.9% { opacity: 1; }
+      22%, 100% { opacity: 0; }
+    }
+
+    /* Line 2: Everything Developer (22% - 42%) */
+    .l2 {
+      animation: l2 16s linear infinite;
+    }
+    @keyframes l2 {
+      0%, 21.9% { opacity: 0; }
+      22%, 41.9% { opacity: 1; }
+      42%, 100% { opacity: 0; }
+    }
+
+    /* Line 3: Stack: Gemini, ChatGPT, Claude (42% - 65%) */
+    .l3 {
+      animation: l3 16s linear infinite;
+    }
+    @keyframes l3 {
+      0%, 41.9% { opacity: 0; }
+      42%, 64.9% { opacity: 1; }
+      65%, 100% { opacity: 0; }
+    }
+
+    /* Line 4a: Writing prompts (65% - 82%) */
+    .l4a {
+      animation: l4a 16s linear infinite;
+    }
+    @keyframes l4a {
+      0%, 64.9% { opacity: 0; }
+      65%, 81.9% { opacity: 1; }
+      82%, 100% { opacity: 0; }
+    }
+
+    /* Line 4b: Writing code (82% - 100%) */
+    .l4b {
+      animation: l4b 16s linear infinite;
+    }
+    @keyframes l4b {
+      0%, 81.9% { opacity: 0; }
+      82%, 99.9% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Line 1 -->
+  <g class="l1">
+    <text x="50%" y="36" text-anchor="middle" class="text">Hey, I'm Max (yaksflash) 👋</text>
+  </g>
+
+  <!-- Line 2 -->
+  <g class="l2">
+    <text x="50%" y="36" text-anchor="middle" class="text">Everything Developer</text>
+  </g>
+
+  <!-- Line 3 -->
+  <g class="l3">
+    <text x="50%" y="36" text-anchor="middle" class="text">Stack: Gemini, ChatGPT, Claude</text>
+  </g>
+
+  <!-- Line 4a: Writing prompts -->
+  <g class="l4a">
+    <text x="50%" y="36" text-anchor="middle" class="text">Writing prompts</text>
+  </g>
+
+  <!-- Line 4b: Writing code -->
+  <g class="l4b">
+    <text x="50%" y="36" text-anchor="middle" class="text">Writing code</text>
+  </g>
+</svg>
